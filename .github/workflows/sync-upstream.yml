@@ -2,7 +2,7 @@ name: Sync fork with upstream
 
 on:
   schedule:
-    - cron: "*/10 * * * *" # Daily at 03:17 UTC
+    - cron: " * * * *" # Daily at 03:17 UTC
   workflow_dispatch:
 
 permissions:
